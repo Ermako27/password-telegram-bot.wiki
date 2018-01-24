@@ -10,3 +10,6 @@
 * https://habrahabr.ru/post/210760/
 * https://habrahabr.ru/post/145667/
 * https://habrahabr.ru/post/145648/
+
+### Веб фрэймворк (Flask)
+https://habrahabr.ru/post/346306/
